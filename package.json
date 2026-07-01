@@ -1,0 +1,47 @@
+{
+  "name": "@furlpay/account-kit",
+  "version": "0.1.0",
+  "description": "Furlpay smart-contract SDK — Safe/ERC-4337 deployment, paymaster & escrow bindings",
+  "license": "MIT",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "devDependencies": {
+    "typescript": "5.5.3"
+  },
+  "homepage": "https://github.com/FurlPay/furlpay-account-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FurlPay/furlpay-account-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FurlPay/furlpay-account-kit/issues"
+  },
+  "author": "Furlpay <hello@furlpay.com>",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "furlpay",
+    "safe",
+    "erc-4337",
+    "account-abstraction",
+    "paymaster",
+    "escrow",
+    "smart-account"
+  ],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  }
+}
