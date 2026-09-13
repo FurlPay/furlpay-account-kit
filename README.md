@@ -4,7 +4,6 @@
 ![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
 
 [![npm](https://img.shields.io/npm/v/%40furlpay%2Faccount-kit)](https://www.npmjs.com/package/@furlpay/account-kit)
-[![CI](https://github.com/FurlPay/furlpay-account-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/FurlPay/furlpay-account-kit/actions)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
 Programmatic access to Furlpay's on-chain account layer: deploy [Safe](https://safe.global) smart accounts from passkey (WebAuthn) signers, configure gas-sponsoring Paymasters, and manage time-locked pre-authorization escrow holds — the primitive that makes hotel and fuel pre-auths work on self-custodial cards.
