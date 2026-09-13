@@ -1,5 +1,8 @@
 # @furlpay/account-kit
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+
 [![npm](https://img.shields.io/npm/v/%40furlpay%2Faccount-kit)](https://www.npmjs.com/package/@furlpay/account-kit)
 [![CI](https://github.com/FurlPay/furlpay-account-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/FurlPay/furlpay-account-kit/actions)
 [![license](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
